@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 104" width="224" height="104" role="img" aria-label="Continuous delivery loop">
+  <defs>
+    <linearGradient id="silver" x2="1" y2="0.45">
+      <stop stop-color="#98a2ba"/><stop offset=".48" stop-color="#fefeff"/><stop offset="1" stop-color="#a3aec7"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1=".1" x2="1" y2=".8">
+      <stop stop-color="#939cb5"/><stop offset=".57" stop-color="#d0d6e3"/><stop offset="1" stop-color="#fafbff"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".04" y1=".9" x2=".94" y2=".12">
+      <stop stop-color="#0654ff"/><stop offset=".55" stop-color="#039dff"/><stop offset="1" stop-color="#00d6ff"/>
+    </linearGradient>
+    <linearGradient id="turn" x1=".15" y1=".14" x2=".87" y2=".73">
+      <stop stop-color="#005aff"/><stop offset=".47" stop-color="#00a3ff"/><stop offset="1" stop-color="#0052ee"/>
+    </linearGradient>
+  </defs>
+  <path d="M43 3H76L113 32 85 53 49 30Z" fill="url(#fold)"/>
+  <path d="M1 44 44 3H76L50 31 8 72 1 65Z" fill="#f4f7ff"/>
+  <path d="M8 72 27 53 54 76 28 92Z" fill="url(#fold)"/>
+  <path d="M90 74 111 62H152V78L132 97Z" fill="url(#fold)"/>
+  <path d="M130 96 183 52 211 75 181 101H138Z" fill="url(#silver)"/>
+  <path d="M151 28 180 3 223 44V65L211 76Z" fill="url(#turn)"/>
+  <path d="M27 91 145 3H180L152 28V43H131L71 101H37Z" fill="url(#sky)"/>
+</svg>
